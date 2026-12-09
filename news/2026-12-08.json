@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-08",
+  "items": [
+    {
+      "tag": "Model release",
+      "date": "This week",
+      "h": "Google launches Gemini 4 Live for faster real-time voice",
+      "s": "Google released Gemini 4 Live and Gemini 4 Live Translate. Google says the voice model starts answering over three times faster than the previous version, while Live Translate cuts translation delay to under two seconds across 70+ languages. Both are available to developers in Google AI Studio and the Live API, and Live Translate is rolling out in Google Translate and Meet.",
+      "q": "How would you measure whether faster voice responses actually increase usage?",
+      "src": "Google blog",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    },
+    {
+      "tag": "Open-weight model",
+      "date": "1 Dec",
+      "h": "Amazon releases Ergo, its first open-weight AI model",
+      "s": "At AWS re:Invent, Amazon released Ergo, an open-weight model built for coding and long, multistep agent tasks. Companies can download the weights and run it on their own infrastructure, or use it on Bedrock at $1 per million input tokens and $3 per million output tokens. TechCrunch reports the model has 1.1 trillion parameters.",
+      "q": "Why would a cloud company give away a model's weights? Map the business logic.",
+      "src": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+    },
+    {
+      "tag": "Product feature",
+      "date": "2 Dec",
+      "h": "ChatGPT's Dots agents reach Plus subscribers",
+      "s": "OpenAI expanded Dots, its agents that keep working between chats, to ChatGPT Plus worldwide. Each dot gets its own virtual computer and can use thousands of plug-ins such as Slack and Gmail. Dots first launched in September for higher-priced plans and are also rolling out to Business plans, with Plus usage limits applying.",
+      "q": "What metrics would tell OpenAI that Dots are ready for free users?",
+      "src": "OpenAI",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+    },
+    {
+      "tag": "Open-source AI",
+      "date": "This week",
+      "h": "Cohere open-sources Transcribe 2 speech recognition",
+      "s": "Cohere released Transcribe 2 and a smaller Nano version as open-weight speech-to-text models under the Apache 2.0 licence. They support 14 languages and add word-level timestamps and automatic language detection. Cohere says the 2-billion-parameter model ranks first among open models on the Open ASR Leaderboard; these are its own reported results.",
+      "q": "Is open-sourcing a strong model a good strategy for an enterprise AI company?",
+      "src": "Cohere",
+      "url": "https://cohere.com/blog/transcribe-2"
+    },
+    {
+      "tag": "GenAI policy",
+      "date": "5 Dec",
+      "h": "YouTube stops paying subscription royalties on fully AI songs",
+      "s": "YouTube is excluding fully AI-generated tracks from its subscription payouts, so they earn nothing from Premium and YouTube Music subscribers, though they can still earn ad revenue. It is also favouring human-made music in recommendations and launching a tool that lets artists flag AI copies of their singing voices. Suno's CEO said he supports the move.",
+      "q": "How should a platform decide what counts as 'fully AI' music, and what are the risks?",
+      "src": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+    }
+  ]
+}
